@@ -6,7 +6,7 @@ conn = psycopg.connect(
     dbname="benchmark", user="postgres", password="postgres", host="localhost", port="5432"
 )
 PRODUCT_MOCK_DATA = ['Рис', 'Чечевица', 'Картофель', 'Оливковое масло', 'Консервированный тунец', 'Яблоки', 'Пшеничная мука', 'Мёд', 'Морковь', 'Грецкие орехи']
-NUM_ORDERS = 700_000
+NUM_ORDERS = 7_000_000
 BATCH_SIZE = 100_000
 
 def random_product():
